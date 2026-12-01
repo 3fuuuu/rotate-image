@@ -1,0 +1,14 @@
+
+{
+  "manifest_version": 3,
+  "name": "Image Viewer Controls",
+  "version": "0.1.0",
+  "description": "Controls for standalone images in Chrome",
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
